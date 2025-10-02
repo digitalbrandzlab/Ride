@@ -1,0 +1,1 @@
+Open the HTML files in a browser to view realistic mockups for Ride.
